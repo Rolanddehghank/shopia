@@ -1,0 +1,34 @@
+{
+  "1": [
+    {
+      "stars": 5,
+      "comment": "Très bon ballon, rebond agréable"
+    }
+  ],
+  "2": [
+    {
+      "stars": 4,
+      "comment": "Bon grip"
+    },
+    {
+      "stars": 3,
+      "comment": "S'use un peu vite"
+    }
+  ],
+  "5": [
+    {
+      "stars": 5,
+      "comment": "Super chaussures pour courir"
+    },
+    {
+      "stars": 4,
+      "comment": "Confortables"
+    }
+  ],
+  "6": [
+    {
+      "stars": 5,
+      "comment": "Super trail !!!"
+    }
+  ]
+}

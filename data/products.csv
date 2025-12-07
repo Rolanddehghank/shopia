@@ -1,0 +1,9 @@
+id,name,image,category
+1,Ballon Basket,ball_basket.png,Ballon
+2,Ballon Football,ball_football.png,Ballon
+3,Haltère 5kg,dumbbell_5kg.png,Accessoire
+4,Veste Running,running_jacket.png,Textile
+5,Chaussure Running,shoe_run.png,Chaussure
+6,Chaussure Trail,shoe_trail.png,Chaussure
+7,Sac de sport,sport_bag.png,Sac
+8,Tapis Yoga,yoga_mat.png,Yoga
