@@ -1,8 +1,9 @@
-
 streamlit
 pandas
-scikit-learn
-torch
-torchvision
-tensorflow
 numpy
+Pillow
+scikit-learn
+textblob
+textblob-fr
+reportlab
+
